@@ -14,11 +14,13 @@ A 3D shooter with walls that break and ground you can dig. Play alone against bo
 ## What's in it
 
 - Team deathmatch, Hold the pans, Free for all and Gun race
-- Four maps, plus Random, which builds a different place every match
+- Six maps, plus Random, which builds a different place every match
 - Walls break where you shoot them, depending on the material. Make a big enough hole and you can walk through
-- A shovel for digging trenches and piling up dirt as cover
+- Floors break too, and a building that loses its support comes down as rubble
+- Solid ground: dig trenches, tunnels and small caves, or pile up dirt as cover
 - Custom rules: team size, bots, score, time, health, weapons, gravity, friendly fire and more
-- 16 weapons with attachments, and skins you unlock with kills
+- 27 weapons, from pistols to light machine guns and a rocket launcher, with attachments and skins you unlock with kills
+- Mounted guns you can take over
 - Nine streak rewards. Pick one each for 3, 5 and 7 kills in a row
 - 10 perks, armour plates, grenades, thermite that burns the ground, and stims
 - Sprint, slide, dive, vault, climb, prone and lean
@@ -34,6 +36,7 @@ A 3D shooter with walls that break and ground you can dig. Play alone against bo
 | R, G, V | Reload, throw, melee |
 | F, X | Fit armour plate, use stim |
 | B | Shovel: dig, then place the dirt |
+| H | Use a mounted gun |
 | 3, 4, 5 | Use a streak reward |
 | Middle mouse, T | Mark a spot, chat |
 
