@@ -17,9 +17,12 @@ A 3D shooter with walls that break and ground you can dig. Play alone against bo
 - Six maps, plus Random, which builds a different place every match
 - Walls break where you shoot them, depending on the material. Make a big enough hole and you can walk through
 - Floors break too, and a building that loses its support comes down as rubble
+- Wood and trees burn, fire spreads, and trees and roofs fall when nothing holds them up
+- Buildings with roofs, balconies and outside stairs to fight from
 - Solid ground: dig trenches, tunnels and small caves, or pile up dirt as cover
 - Custom rules: team size, bots, score, time, health, weapons, gravity, friendly fire and more
-- 27 weapons, from pistols to light machine guns and a rocket launcher, with attachments and skins you unlock with kills
+- 28 weapons, from pistols to a rocket launcher and a ballistic shield, with attachments and skins you unlock with kills
+- Two drones per player, for scouting or carrying a grenade
 - Mounted guns you can take over
 - Nine streak rewards. Pick one each for 3, 5 and 7 kills in a row
 - 10 perks, armour plates, grenades, thermite that burns the ground, and stims
@@ -33,7 +36,9 @@ A 3D shooter with walls that break and ground you can dig. Play alone against bo
 | Space | Jump, vault, climb |
 | C, Z | Crouch or slide, prone or dive |
 | Q, E | Lean (hold, or press to toggle: Settings > Lean) |
-| R, G, V | Reload, throw, melee |
+| R, V | Reload, melee |
+| G | Hold to aim a grenade, let go to throw |
+| N | Fly a drone, or put the tablet down |
 | F, X | Fit armour plate, use stim |
 | B | Shovel: dig, then place the dirt |
 | H | Use a mounted gun |
