@@ -1,6 +1,6 @@
 # Saltline
 
-A 3D shooter set in an abandoned salt works. Play alone against bots, or host a match that friends join from their browser.
+A 3D shooter with walls that break and ground you can dig. Play alone against bots, or host a match that friends join from their browser.
 
 ## [Download Saltline for Windows](https://github.com/wmacl006-spec/games/raw/main/saltline/Saltline.zip)
 
@@ -14,8 +14,13 @@ A 3D shooter set in an abandoned salt works. Play alone against bots, or host a 
 ## What's in it
 
 - Team deathmatch, Hold the pans, Free for all and Gun race
-- Custom rules: team size, bots, score, time, health, weapons, gravity and more
-- 12 weapons with attachments, 10 perks, armour plates, grenades, thermite and stims
+- Four maps, plus Random, which builds a different place every match
+- Walls break where you shoot them, depending on the material. Make a big enough hole and you can walk through
+- A shovel for digging trenches and piling up dirt as cover
+- Custom rules: team size, bots, score, time, health, weapons, gravity, friendly fire and more
+- 16 weapons with attachments, and skins you unlock with kills
+- Nine streak rewards. Pick one each for 3, 5 and 7 kills in a row
+- 10 perks, armour plates, grenades, thermite that burns the ground, and stims
 - Sprint, slide, dive, vault, climb, prone and lean
 
 ## Main controls
@@ -28,6 +33,8 @@ A 3D shooter set in an abandoned salt works. Play alone against bots, or host a 
 | Q, E | Lean (hold, or press to toggle: Settings > Lean) |
 | R, G, V | Reload, throw, melee |
 | F, X | Fit armour plate, use stim |
+| B | Shovel: dig, then place the dirt |
+| 3, 4, 5 | Use a streak reward |
 | Middle mouse, T | Mark a spot, chat |
 
 Every key can be changed in Settings. See [credits](CREDITS.md) for the sounds and models.
